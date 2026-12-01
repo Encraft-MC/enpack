@@ -71,6 +71,7 @@ def verify_pack(pack_dir, download):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("pack", nargs="?", default="enroyale", help="pack directory to verify")
     parser.add_argument("--download", action="store_true", help="also verify external JAR downloads")
     args = parser.parse_args()
-    verify_pack(ROOT / "enroyale", args.download)
+    verify_pack(ROOT / args.pack, args.download)
