@@ -1,0 +1,26 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/enjanken.pw.toml"
+hash = "a33093774c60f1f6c32cd48b5747a171b09ae4a413efd780b54c97fb2235f735"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "b1f9047d035120b5cf476af4d58b66c29fbcfe8531ec53ae93befbef9cb0a318"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "854bb2ddef475af3044ef8ca84f12c01b992981822f4eee501a26585e8aa4e8e"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "dc4a160e24e05c31e532b4fd50b67f73fc5506a8bcc25ccad701403163759e8b"
+metafile = true
+
+[[files]]
+file = "mods/strata.pw.toml"
+hash = "051f19eeb0f31f9ab3d4d3ff416b84f0ee2a69d990a847647dd78535ba47f69b"
+metafile = true

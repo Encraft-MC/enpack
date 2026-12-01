@@ -1,0 +1,15 @@
+name = "Strata"
+filename = "strata-runtime-minecraft-fabric-26.3-0.3.4.jar"
+side = "client"
+
+[download]
+url = "https://github.com/sya-ri/strata/releases/download/v0.3.4/strata-runtime-minecraft-fabric-26.3-0.3.4.jar"
+hash-format = "sha256"
+hash = "c15977d359c6f39d1afbe63bfe23b230e5272ff4b3ca992ab49754c8c6a8077a"
+
+[update]
+[update.github]
+branch = "master"
+regex = "fabric-26\\.3-.*\\.jar$"
+slug = "sya-ri/strata"
+tag = "v0.3.4"

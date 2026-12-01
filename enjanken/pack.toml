@@ -1,0 +1,13 @@
+name = "EnJanken"
+author = "EnCraft"
+version = "261201"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "9fc04959068bbf13bcbdd4ab7065e7e49bd8ca7f570169f69cb8fab1bca9528a"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"
