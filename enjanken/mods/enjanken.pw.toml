@@ -3,6 +3,6 @@ filename = "enjanken-client-261201.jar"
 side = "client"
 
 [download]
-url = "https://encraft-mc.github.io/enpack/artifacts/enjanken/261201/enjanken-client-261201.jar"
+url = "https://encraft-mc.github.io/enpack/artifacts/enjanken/261201/kotlin/enjanken-client-261201.jar"
 hash-format = "sha256"
-hash = "47417a5cb381491dd5f501b138222eef0c1e7edaf1be9e1c4d8526a0e006ac14"
+hash = "b9408a679f98f3bc2315c8f52d082c13420b35481a6327ad98b84819db21daf7"
