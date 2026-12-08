@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/enjanken.pw.toml"
-hash = "ce3aba0ab517fa369003dd3095628ca646288d6537c7a38779527b75a45eab6a"
+hash = "bbfbcd3a6b1f14ea4a76aad6e28d8741e66b0a92ec88f74bed4269a0c2757a2b"
 metafile = true
 
 [[files]]

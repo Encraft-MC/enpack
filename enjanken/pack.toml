@@ -1,12 +1,12 @@
 name = "EnJanken"
 author = "EnCraft"
-version = "261201"
+version = "261209"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "7be9c808608be02710d3f9d28ffd78d40552b78d901cca3ea81522ec31b10294"
+hash = "c926f80a1fa26d91937bbccd91275348982316fa0d2370fa1fec70413c386ccc"
 
 [versions]
 fabric = "0.20.1"
